@@ -46,13 +46,10 @@ Certifique-se de ter o Node.js e o npm (ou yarn/pnpm) instalados em sua máquina
 1.  Clone o repositório:
     ```bash
     git clone https://github.com/felipebarbosa24/sistema-de-votacao-ORIENTA-FRONT.git
-    cd sistema-votacao-orienta
     ```
 2.  Instale as dependências:
     ```bash
-    npm install --legacy-peer-deps
-    # ou yarn install
-    # ou pnpm install
+    npm install
     ```
 
 ### Execução
@@ -60,8 +57,6 @@ Certifique-se de ter o Node.js e o npm (ou yarn/pnpm) instalados em sua máquina
 1.  Inicie o servidor de desenvolvimento:
     ```bash
     npm run dev
-    # ou yarn dev
-    # ou pnpm dev
     ```
 2.  Abra seu navegador e acesse `http://localhost:3000`.
 
